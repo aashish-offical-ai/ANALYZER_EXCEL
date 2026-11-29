@@ -60,7 +60,7 @@ This project combines **Excel formulas, PivotTables, Conditional Formatting, Wha
 The final dashboard uses a dark navy/purple theme with interactive KPI cards, slicers, an Order Date timeline, and four main visualizations.
 
 <p align="center">
-  <img src="./Images/DASHBOARD.JPG" alt="Sales Performance Dashboard" width="900">
+  <img src="Images/DASHBOARD.png" alt="Sales Performance Dashboard" width="900">
 </p>
 
 ### Dashboard Components
